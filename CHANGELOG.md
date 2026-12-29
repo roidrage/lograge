@@ -1,5 +1,9 @@
 # Change Log
 
+### Unreleased
+
+* Add a logfmt formatter
+
 ### 0.16.0
 
 * Keep logging when the JSON and Cee formatters receive data that the json gem refuses to generate, such as non-ASCII binary strings (rejected since json 3.1) or invalid UTF-8. Affected strings, symbols and objects (such as exceptions with binary messages) are converted to UTF-8, replacing invalid bytes, instead of the whole log line being lost [#409](https://github.com/roidrage/lograge/issues/409)
