@@ -376,7 +376,7 @@ end
 
 ## Alternative & Related Projects
 
-* [`rails_semantic_logger` is a similar project with different functionality](https://logger.rocketjob.io/rails).
+* [`rails_semantic_logger` is a similar project with different functionality](https://logger.reidmorrison.com/rails).
 * [`simple_structured_logger`](https://github.com/iloveitaly/simple_structured_logger) adds structured logging to the rest of your application
 
 ## Contributing ##
